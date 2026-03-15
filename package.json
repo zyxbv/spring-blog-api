@@ -1,0 +1,30 @@
+{
+  "name": "spring-blog-backend",
+  "version": "1.0.0",
+  "description": "Spring '赴冬约 博客后端服务",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^8.0.0",
+    "bcryptjs": "^2.4.3",
+    "express-session": "^1.17.3",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "express-rate-limit": "^7.1.5",
+    "nodemailer": "^6.9.7"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "keywords": [
+    "blog",
+    "backend",
+    "express"
+  ],
+  "author": "Spring",
+  "license": "MIT"
+}
